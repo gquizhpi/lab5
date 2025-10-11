@@ -8,33 +8,32 @@
 
   <h1>Volunteer Form</h1>
 
-  <!-- FORM -->
-    <form action="http://bloomingdale.sat.iit.edu/kriedan/lab3formscript.php" method="post">
-    <!-- HIDDEN FIELD (MY NAME) -->
-    <input type="hidden" name="hidden_field" value="Giovanni Quizhpi" />
+  <form action="http://bloomingdale.sat.iit.edu/kriedan/lab3formscript.php" method="post">
+    <!-- Hidden field submits your name -->
+    <input type="hidden" name="hidden_field" value="Giovanni Quizhpi">
 
     <!-- MY INFO -->
     <fieldset>
       <legend>My Info</legend>
 
-      <label for="first_name_field">first name:</label>
-      <input type="text" id="first_name_field" name="first_name_field" /><br>
+      <label for="first_name_field">first name:</label><br>
+      <input type="text" id="first_name_field" name="first_name_field" autocomplete="given-name" required><br>
 
-      <label for="last_name_field">last name:</label>
-      <input type="text" id="last_name_field" name="last_name_field" /><br>
+      <label for="last_name_field">last name:</label><br>
+      <input type="text" id="last_name_field" name="last_name_field" autocomplete="family-name" required><br>
 
-      <label for="phone_field">phone:</label>
-      <input type="tel" id="phone_field" name="phone_field" /><br>
+      <label for="phone_field">phone:</label><br>
+      <input type="tel" id="phone_field" name="phone_field" autocomplete="tel"><br>
 
-      <label for="email_field">email:</label>
-      <input type="email" id="email_field" name="email_field" /><br><br>
+      <label for="email_field">email:</label><br>
+      <input type="email" id="email_field" name="email_field" autocomplete="email" required><br><br>
 
       <span>Gender:</span><br>
       <label for="gender_male">
         <input type="radio" id="gender_male" name="gender_field" value="Male">
         Male
       </label>
-      <label for="gender_female">
+      <label for="gender_female" style="margin-left:1em;">
         <input type="radio" id="gender_female" name="gender_field" value="Female">
         Female
       </label>
@@ -58,42 +57,35 @@
       <p><strong>Days Available:</strong></p>
 
       <label for="sun">
-        <input type="checkbox" id="sun" name="available_field[]" value="Sunday">
-        Sunday
+        <input type="checkbox" id="sun" name="available_field[]" value="Sunday"> Sunday
       </label><br>
 
       <label for="mon">
-        <input type="checkbox" id="mon" name="available_field[]" value="Monday">
-        Monday
+        <input type="checkbox" id="mon" name="available_field[]" value="Monday"> Monday
       </label><br>
 
       <label for="tue">
-        <input type="checkbox" id="tue" name="available_field[]" value="Tuesday">
-        Tuesday
+        <input type="checkbox" id="tue" name="available_field[]" value="Tuesday"> Tuesday
       </label><br>
 
       <label for="wed">
-        <input type="checkbox" id="wed" name="available_field[]" value="Wednesday">
-        Wednesday
+        <input type="checkbox" id="wed" name="available_field[]" value="Wednesday"> Wednesday
       </label><br>
 
       <label for="thu">
-        <input type="checkbox" id="thu" name="available_field[]" value="Thursday">
-        Thursday
+        <input type="checkbox" id="thu" name="available_field[]" value="Thursday"> Thursday
       </label><br>
 
       <label for="fri">
-        <input type="checkbox" id="fri" name="available_field[]" value="Friday">
-        Friday
+        <input type="checkbox" id="fri" name="available_field[]" value="Friday"> Friday
       </label><br>
 
       <label for="sat">
-        <input type="checkbox" id="sat" name="available_field[]" value="Saturday">
-        Saturday
+        <input type="checkbox" id="sat" name="available_field[]" value="Saturday"> Saturday
       </label><br><br>
 
       <label for="comments_field"><strong>Comments</strong></label><br>
-        <textarea id="comments_field" name="comments_field" rows="4" cols="40"></textarea>
+      <textarea id="comments_field" name="comments_field" rows="4" cols="40"></textarea>
     </fieldset>
 
     <br>
